@@ -1,4 +1,4 @@
-# TaskQueueX
+# Job Stream
 
 A distributed background job processing platform built with Java 21, Spring Boot 3.x, PostgreSQL, Redis, and MinIO. This project demonstrates production-ready backend engineering practices including asynchronous processing, queue-based architecture, worker orchestration, retry mechanisms, and cloud-style storage patterns.
 
